@@ -1,6 +1,10 @@
 Welcome to the CtoPas wiki!
 
-This project consists of loosely coupled modules, which also can be used independently. Eventually the project will be split into Delphi packages later. The front end part consists of a C scanner and preprocessor (uScanC), parser (uParseC), meta file reader and writer (uTablesC), and a gemeral (uTranslator) and Pascal back end module (uToPas). A GUI has been added (fScanLog) for quick exploration and use as a header file translator.
+Several header file converters are available for C to Delphi conversion. These converters are easy to use, but guess about some data types and subroutine parameter types. The CToPas converter instead is based on some concrete compiler, to be supplied by the user, and shall also allow to convert entire libraries or programs from C to Delphi.
+
+This project consists of loosely coupled modules, which also can be used independently. Eventually the project will be split into Delphi packages later. The front end part consists of a C scanner and preprocessor (uScanC), parser (uParseC), meta file reader and writer (uTablesC), and a general (uTranslator) and Pascal back end module (uToPas). A GUI has been added (fScanLog) for quick exploration and use as a header file translator. The user interface is not restricted to a GUI, see the hooks in uUI.
+
+Please download a release package first, it contains documentation and configuration files which are required for efficient use of the converter.
 
 ## The C Front End
 The scanner, preprocessor and parser implement a full C compiler front end, emulating various C compiler (MSVC, C++Builder, gcc). The related settings and header search path can be specified in configuration files, using C syntax and special pragmas. **ToDo:** The configuration files reside in the program data directory, which should be made available in addition to the source files.   
